@@ -4,9 +4,9 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Archivo+Black&family=JetBrains+Mono:wght@400;500;700&display=swap">
 <style>
   :root{
-    --pitch:#0A0B0C; --panel:#131617; --panel2:#1A1E20; --line:#262B2D;
-    --chalk:#E9EBEA; --mute:#8D9694; --dim:#5F6866;
-    --red:#E4002B; --volt:#C6FF3D; --silver:#C9CFD2;
+    --pitch:#0b0b0c; --panel:#131617; --panel2:#1A1E20; --line:#262B2D;
+    --chalk:#e8e4dc; --mute:#8a857c; --dim:#5F6866;
+    --red:#d22; --alert:#ff4d4d; --amber:#e0a040; --volt:#7fbf7f; --silver:#C9CFD2;
     --maxw:780px;
   }
   *{box-sizing:border-box}
@@ -28,7 +28,7 @@
   .tag.live{border-color:var(--volt);color:var(--volt)}
   .verdict{font-family:'Archivo Black',sans-serif;font-size:clamp(19px,4.4vw,25px);
     line-height:1.25;margin:26px 0 0;letter-spacing:-.01em}
-  .verdict em{font-style:normal;color:var(--red)}
+  .verdict em{font-style:normal;color:var(--chalk);border-bottom:2px solid var(--red)}
 
   section{padding:46px 0 0}
   .sechead{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
@@ -76,7 +76,7 @@
   .sheet-when{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.11em;
     text-transform:uppercase;color:var(--mute);margin-top:9px}
   .swapped{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10px;
-    letter-spacing:.1em;text-transform:uppercase;color:var(--red);
+    letter-spacing:.1em;text-transform:uppercase;color:var(--alert);
     border:1px solid var(--red);padding:2px 6px;border-radius:2px;vertical-align:middle}
   .settings{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);
     border-bottom:1px solid var(--line)}
@@ -96,7 +96,7 @@
   .xi td:last-child{font-family:'JetBrains Mono',monospace;font-size:12.5px;text-align:right;
     padding-right:18px;white-space:nowrap}
   .xi tr.key{background:rgba(228,0,43,.07)}
-  .xi tr.key td:first-child{box-shadow:inset 3px 0 0 var(--red);color:var(--red)}
+  .xi tr.key td:first-child{box-shadow:inset 3px 0 0 var(--red);color:var(--alert)}
   .xi tr.key td:last-child{color:var(--volt);font-weight:500}
   .xi .was{display:block;font-family:'JetBrains Mono',monospace;font-size:10.5px;
     color:var(--dim);margin-top:2px;font-weight:400}
@@ -143,7 +143,7 @@
   @media(min-width:620px){.kits{grid-template-columns:1fr 1fr}}
   .kit{background:var(--panel);padding:17px 18px}
   .kit .slot{font-family:'Archivo Black',sans-serif;font-size:11px;letter-spacing:.14em;
-    text-transform:uppercase;color:var(--red);margin-bottom:9px}
+    text-transform:uppercase;color:var(--alert);margin-bottom:9px}
   .kit .slot.gk{color:var(--volt)}
   .kit .slot.flip{color:var(--silver)}
   .kit .name{font-weight:600;font-size:15px}
@@ -187,7 +187,7 @@
   .bars .r:last-child{border-bottom:0}
   .bars .r.bad{background:rgba(228,0,43,.10)}
   .bars .lbl{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--mute);white-space:nowrap}
-  .bars .r.bad .lbl{color:var(--red)}
+  .bars .r.bad .lbl{color:var(--alert)}
   .bars .track{background:var(--panel2);height:16px;border-radius:2px;overflow:hidden}
   .bars .fill{height:100%;background:var(--volt);display:block}
   .bars .r.bad .fill{background:var(--red)}
